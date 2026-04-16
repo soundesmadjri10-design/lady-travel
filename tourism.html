@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lady Travel</title>
+  <link rel="stylesheet" href="tour.css"/>
+</head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo"><br>Lady<br>Travel</div>
+  <nav style="display:flex;flex-direction:column;gap:8px;align-items:center;">
+    <div class="nav-item active" title="Dashboard">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Home</span>
+    </div>
+    <div class="nav-item" title="Upcoming">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span>Upcoming</span>
+    </div>
+    <div class="nav-item" title="Explore">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24,7.76 14.12,14.12 7.76,16.24 9.88,9.88"/></svg>
+      <span>Explore</span>
+    </div>
+    <div class="nav-item" title="Profile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>Profile</span>
+    </div>
+    <div class="nav-item" title="Settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      <span>Settings</span>
+    </div>
+  </nav>
+ 
+  <div class="nav-bottom">
+    <div class="nav-item" title="Logout">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      <span>Logout</span>
+    </div>
+  </div>
+</aside>
+ 
+
+<div class="main">
+ 
+
+  <div class="topbar">
+    <div class="brand">Lady Travel<span>.</span></div>
+    <div class="search-wrap">
+      <input class="search-input" type="search" placeholder="  Search destinations..."/>
+      <button class="filter-btn">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="12" y1="18" x2="12" y2="18" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+     
+    <div class="user-avatar">
+       
+     <img src="img/papa.jpg">
+    </div>
+  </div>
+ 
+  <div class="content">
+ 
+    <div class="hero-banner">
+      <div class="hero-text">
+        <h2>Discover the Beauty<br>of Algeria 🇩🇿</h2>
+        <p>Explore deserts, mountains, seas and ancient cities — your next adventure awaits.</p>
+        <button class="hero-btn">Start Exploring</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Destinations</div></div>
+        <div class="stat"><div class="stat-num">4.9</div><div class="stat-label">Rating</div></div>
+        <div class="stat"><div class="stat-num">8k+</div><div class="stat-label">Travellers</div></div>
+      </div>
+    </div>
+ 
+    <div>
+      <div class="section-header">
+        <div class="section-title">Explore</div>
+        <div class="nav-arrows">
+          <button class="arrow-btn">&#8249;</button>
+          <button class="arrow-btn">&#8250;</button>
+        </div>
+      </div>
+ 
+      <div class="explore-wrapper">
+        <div class="axis-labels">
+          <span class="axis-label">oran </span>
+          <span class="axis-label">Algeria</span>
+          <span class="axis-label">constontine</span>
+<span class="axis-label">djmila</span>
+          <span class="axis-label">souk ahras</span>
+          <span class="axis-label">timgad</span>
+<span class="axis-label">chrea</span>
+          <span class="axis-label">djurdjura</span>
+          <span class="axis-label">djanet</span>
+            <span class="axis-label">tamnrast</span>
+        </div>
+ 
+        <div class="cards-scroll">
+ 
+          <div class="dest-card">
+            <img  src="img/قصر الحزاىر.jpg" alt="قصر الحزاىر."> 
+            <div class="card-overlay">
+    <p>The capital city with sea views and historic places.</p>
+  </div>
+
+            <div class="bookmark-btn"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+            <div class="dest-card-body">
+              <h3>Algeria</h3>
+              <div class="dest-meta">
+                <span class="dest-loc">Algeria:</span>
+                <span class="dest-price">10000DA</span>
+        <button class="book-btn">احجز الآن </button>
+
+              </div>
+             
+            </div>
+        
+          </div>
+ 
+          <div class="dest-card">
+            <img src="img/قسنطينة.jpg" alt="Maldives"/>
+            <div class="bookmark-btn"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+              <div class="card-overlay">
+    <p>A city of bridges built over deep valleys.</p>
+  </div>
+
+
+            <div class="dest-card-body">
+              <h3>constontine</h3>
+              <div class="dest-meta">
+                <span class="dest-loc">constontine</span>
+                <span class="dest-price">15000DA</span>
+                <button class="book-btn">احجز الآن </button>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="dest-card">
+            <img src="img/تاحنانت.jpg" alt="Santorini"/>
+            <div class="bookmark-btn"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+             <div class="card-overlay">
+    <p>A desert town with beautiful rocks and ancient art..</p>
+  </div>
+
+            <div class="dest-card-body">
+              <h3>tadjnant</h3>
+              <div class="dest-meta">
+                <span class="dest-loc">tadjnant</span>
+                <span class="dest-price">19000DA</span>
+                <button class="book-btn">احجز الآن </button>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="dest-card">
+            <img src="img/وهران كنيسة.jpg"  alt="Bali"/>
+            <div class="bookmark-btn"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+             <div class="card-overlay">
+    <p> A lively coastal city with music and beaches</p>
+  </div>
+
+            <div class="dest-card-body">
+              <h3>Bali Escape</h3>
+              <div class="dest-meta">
+                <span class="dest-loc">oran</span>
+                <span class="dest-price">20000DA</span>
+                <button class="book-btn">احجز الآن </button>
+              </div>
+            </div>
+          </div>
+
+ <div class="dest-card">
+            <img src="img/جرجرة (2).jpg" alt="Santorini"/>
+            <div class="bookmark-btn"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+             <div class="card-overlay">
+    <p>A mountain range with nature and amazing views</p>
+  </div>
+
+            <div class="dest-card-body">
+              <h3>tadjnant</h3>
+              <div class="dest-meta">
+                <span class="dest-loc">djrjoura</span>
+                <span class="dest-price">19000DA</span>
+                <button class="book-btn">احجز الآن </button>
+              </div>
+            </div>
+          </div>
+
+<div class="dest-card">
+            <img src="img/souk ahras (2).jpg" alt="Santorini"/>
+            <div class="bookmark-btn"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+             <div class="card-overlay">
+    <p>A Roman archaeological site with beautiful old structures.</p>
+  </div>
+
+            <div class="dest-card-body">
+              <h3>souk ahras</h3>
+              <div class="dest-meta">
+                <span class="dest-loc">souk ahras</span>
+                <span class="dest-price">19000DA</span>
+                <button class="book-btn">احجز الآن </button>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+ 
+   
+    <div class="bottom-grid">
+ 
+    
+    </div>
+  </div>
+</div>
+</body>
+</html>
